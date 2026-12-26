@@ -1,6 +1,7 @@
 # InAmigos Foundation – Uniting Minds for Change
 
 A responsive, framework-free NGO Awareness Webpage built with pure **HTML5** and **CSS3** for the **InAmigos Foundation** as a web development internship submission.
+
 Live Demo -https://singhalujjwal9528-ops.github.io/InAmigos-NGO-Awareness/
 
 ---
